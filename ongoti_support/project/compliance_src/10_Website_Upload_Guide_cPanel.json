@@ -1,0 +1,192 @@
+[
+ {
+  "style": "",
+  "isList": false,
+  "text": "Website Upload Guide for cPanel"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Where to place ISPA pages in public_html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Document"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Website Upload Guide for cPanel"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Company"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "oNgoti Tech Solutions"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Version"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "1.0 - Draft for website publication and portal evidence"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Effective date"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "25 May 2026"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Owner"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Compliance Officer / Managing Director"
+ },
+ {
+  "style": "Heading1",
+  "isList": false,
+  "text": "1. Recommended folder structure"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Upload the website-pages folder into public_html/compliance/. The live structure should look like this:"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "public_html/compliance/index.html public_html/compliance/privacy-policy.html public_html/compliance/acceptable-use-policy.html public_html/compliance/fair-use-policy.html public_html/compliance/standard-terms-and-conditions.html public_html/compliance/complaints-and-takedown-procedure.html public_html/compliance/pricing-and-service-disclosure.html public_html/compliance/ISPA_CoC_2017_-_500.png"
+ },
+ {
+  "style": "Heading1",
+  "isList": false,
+  "text": "2. Before upload"
+ },
+ {
+  "style": "ListNumber",
+  "isList": false,
+  "text": "Back up public_html before making changes."
+ },
+ {
+  "style": "ListNumber",
+  "isList": false,
+  "text": "Edit placeholders in the HTML files."
+ },
+ {
+  "style": "ListNumber",
+  "isList": false,
+  "text": "Upload the compliance folder to public_html."
+ },
+ {
+  "style": "ListNumber",
+  "isList": false,
+  "text": "Test each page from a browser."
+ },
+ {
+  "style": "ListNumber",
+  "isList": false,
+  "text": "Add the ISPA Compliance footer link to the main website."
+ },
+ {
+  "style": "Heading1",
+  "isList": false,
+  "text": "3. Suggested final URLs"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Page"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "URL"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "ISPA Compliance"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Privacy Policy"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/privacy-policy.html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Acceptable Use Policy"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/acceptable-use-policy.html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Fair Use Policy"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/fair-use-policy.html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Standard Terms and Conditions"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/standard-terms-and-conditions.html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Complaints and Takedown Procedure"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/complaints-and-takedown-procedure.html"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "Pricing and Service Disclosure"
+ },
+ {
+  "style": "",
+  "isList": false,
+  "text": "https://www.ongotitech.co.za/compliance/pricing-and-service-disclosure.html"
+ }
+]
